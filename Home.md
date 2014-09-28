@@ -1,1 +1,4 @@
-Welcome to the coide wiki!
+Links:
+
+* [[About|About]]
+* [[Quick-Start|Quick-Start]]
