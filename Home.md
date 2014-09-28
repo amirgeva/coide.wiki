@@ -5,6 +5,8 @@ The goal of this project is to create a lightweight, yet powerful IDE for progra
 These are relatively modest goals.  
 This project does not attempt to take on Visual Studio in Windows, nor does it try to provide a do-it-all platform like Eclipse and Netbeans.
 
+It is intended for one platform right now (Linux / g++).
+
 I've been working on an ARM embedded platform running Ubuntu, and have been using Netbeans as my development environment.  Unfortunately, it proved to be slow and heavy.  When doing anything, even simple editing, it would tie an entire core of the CPU, making it sluggish.
 
 The main features of this IDE are:
