@@ -4,8 +4,8 @@ Each setting is always a tuple, where the first two members are 'name' and 'titl
 
 The third member can be either:
 
-1.  a string containing pipe delimited pulldown options
-2.  'CB' for a checkbox, followed by a boolean member for the default, and the flag that is used if true
+1.  A string containing pipe delimited pull-down options
+2.  'CB' for a check-box, followed by a boolean member for the default, and the flag that is used if true
 3.  'STR' for a single-line string value, followed by the string default
 4.  'EDIT' for a multi-line string value, followed by the string default
 
