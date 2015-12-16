@@ -15,4 +15,4 @@ Each such project has an optional control file called:  `mk.cfg`
 This is a properties file, making its structure look like a collection of   `NAME=VALUE` lines.
 For more information (link to future wiki page).
 
-If a [[mk.cfg|`mk.cfg`]] doesn't exist, or if it does not specify a `TYPE` variable, the project is assumed to be a library, unless at least one source file has the `main` function, in which case it would be generated as an application.
+If a [[`mk.cfg`|mk.cfg]] doesn't exist, or if it does not specify a `TYPE` variable, the project is assumed to be a library, unless at least one source file has the `main` function, in which case it would be generated as an application.
