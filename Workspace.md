@@ -9,7 +9,7 @@ The IDE also creates and maintains the following folders:
 * intr      - Intermediate files, such as .o files
 * out       - Output files, such as libraries and executables of workspace projects
 
-Each directory in the _src_ sub-tree is considered to be a project if it contains source files (*.cpp).
+Each directory in the _src_ sub-tree is considered to be a project if it contains source files (*.cpp).  Note that currently all source files must reside in the project directory.
 Each such project has an optional control file called:  `mk.cfg`
 
 This is a properties file, making its structure look like a collection of   `NAME=VALUE` lines.
