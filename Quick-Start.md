@@ -1,4 +1,4 @@
-To read high level details about this project, please refer to the [[About|About]] page
+To read high level details about this project, please refer to the [[Home|Home]] page
 
 In order to use this IDE, please first read about the [[Workspace|Workspace]] concept and structure.
 
