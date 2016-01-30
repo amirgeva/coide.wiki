@@ -14,7 +14,8 @@ I've been working on an ARM embedded platform running Ubuntu, and have been usin
 The main features of this IDE are:
 * Editing with syntax highlighting and some code completion
 * Automatic generation of makefiles
-* Build, see build output and be able to double click an error to go to the source
+* Build, see build output and be able to double click an error or use F4 to iterate over errors and go to the source
 * Auto-detect undefined references, and automatically suggest libraries that will resolve them
-* Debugger as a wrapper over gdb.  This includes parsers that allow to view STL constructs usefully.
+* Debugger as a wrapper over gdb.  This includes a parser that allows to view STL constructs.
+* Integration with cppcheck for static analysis
 
